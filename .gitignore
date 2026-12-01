@@ -1,7 +1,7 @@
 *.zip
 .DS_Store
 scratch*
-
+*.env
 *.md
 !/README.md
 !/PRIVACY.md

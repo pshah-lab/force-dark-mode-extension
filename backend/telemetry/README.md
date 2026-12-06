@@ -123,8 +123,8 @@ Change both together.
 
 Only combined totals are published at darkmode.pshah.fun/stats.html (the same wording the privacy policy uses); individual reports and random IDs are never published, and groups of fewer than 10 installs are never shown.
 
-`supabase/public_stats.sql` defines `public_stats()`, which returns the whole public document as JSON (shape in
-`documentation/specs/2026-10-14-public-usage-stats-design.md`). Execute is revoked from `public`, `anon` and
+`supabase/public_stats.sql` defines `public_stats()`, which returns the whole public document as JSON (shape: see
+`validatePublicStats` in `lib/publicStats.js`). Execute is revoked from `public`, `anon` and
 `authenticated`, so only the service key used by the function can call it. `api/darkmode-stats.js` checks the
 document again with `validatePublicStats` (`lib/publicStats.js`) and answers an empty 500 rather than serve anything
 that fails the check (a small count, an unknown key, an ID-like string, markup or a link).

@@ -1188,8 +1188,6 @@ test("no document claims a telemetry host permission; the CORS design is describ
   const files = [
     "PRIVACY.md", "CHROMEWEBSTORE.md", "README.md", "CHANGELOG.md",
     "documentation/ThemeSwitcher_Privacy_Compliance_Report.md",
-    "documentation/specs/2026-10-14-opt-in-usage-telemetry-design.md",
-    "documentation/plans/2026-10-14-opt-in-usage-telemetry.md",
     "backend/telemetry/README.md",
     ...fs.readdirSync(path.join(rootDir, "documentation/privacy")).map((f) => `documentation/privacy/${f}`),
   ];
@@ -1225,7 +1223,7 @@ test("options.html and popup.html make no unqualified 'no network requests' clai
 
 test("every IP caveat also says request logs may contain the User-Agent and Accept-Language headers", () => {
   const files = ["PRIVACY.md", "CHROMEWEBSTORE.md", "README.md", "documentation/ThemeSwitcher_Privacy_Compliance_Report.md",
-    "documentation/specs/2026-10-14-opt-in-usage-telemetry-design.md", "backend/telemetry/README.md",
+    "backend/telemetry/README.md",
     ...fs.readdirSync(path.join(rootDir, "documentation/privacy")).map((f) => `documentation/privacy/${f}`)];
   let seen = 0;
   for (const rel of files) {
